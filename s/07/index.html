@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>门后面。</title>
+  <meta name="description" content="没有别人。只有一段被重复了十一年的信号。">
+  <meta name="theme-color" content="#0b0a09">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/found-serif-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="page-signal">
+  <div class="frame">
+    <header class="topbar">
+      <span class="site">接收站 07</span>
+      <span class="status"><i class="dot" aria-hidden="true"></i>接收中</span>
+      <span class="clock">内部页</span>
+    </header>
+
+    <main>
+      <p class="kicker">你翻到了这一页。</p>
+      <h1>门后面<span class="h1-sub">没有别人。</span></h1>
+
+      <div class="copy">
+        <p>只有一段被重复了十一年的信号。</p>
+        <p>我们把它录了下来。它只学会了一句话。</p>
+      </div>
+
+      <section class="player" aria-label="信号样本">
+        <div class="player-head">
+          <span>信号样本 07-A</span>
+          <span id="duration">00:00</span>
+        </div>
+        <div class="player-row">
+          <button type="button" class="play" id="play" aria-label="播放信号样本">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <path class="icon-play" d="M8 5v14l11-7z" fill="currentColor"/>
+              <path class="icon-pause" d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/>
+            </svg>
+          </button>
+          <div class="track" id="track" aria-hidden="true"><div class="bar" id="bar"></div></div>
+        </div>
+        <div class="player-foot">
+          <span class="hint">短的是点，长的是划。听不清就慢一点。</span>
+          <a class="download" href="../../audio/signal-07.wav" download>下载</a>
+        </div>
+        <audio id="audio" src="../../audio/signal-07.wav" preload="metadata"></audio>
+      </section>
+
+      <div class="copy">
+        <p>听出来了吗？</p>
+        <p>那么现在，把这句话原样发回给那个给你乱码的人。<br>不用解释，也不用多问。</p>
+        <p class="em">发过去就好。</p>
+        <p class="small">如果对方问你是从哪里找到的——<br>你就说：我自己找到的。</p>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <span>FOUND / 07</span>
+      <span>信号仍在继续</span>
+    </footer>
+  </div>
+  <script src="../../assets/player.js"></script>
+</body>
+</html>
